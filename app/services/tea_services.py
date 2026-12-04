@@ -58,7 +58,6 @@ class TeaService:
         # Convert raw dictionaries into a clean list of validation Pydantic objects
         return [TeaBase(**tea) for tea in _mock_database_teas]
     
-    
     @staticmethod
     async def get_single_tea_by_id(tea_id: str) -> Optional[TeaBase]:
         # Pure python business logic / DB communication
@@ -73,5 +72,33 @@ class TeaService:
             resource_id=tea_id,
         )
     
-    
-    
+    @staticmethod
+    async def update_tea_by_id(tea_id: str, update_data: TeaCreate) -> TeaBase:
+        """Updates an existing tea record in the data layer."""
+        updated_tea_dict = update_data.model_dump()
+        
+        formatted_origin = updated_tea_dict['origin'].lower()
+        
+        if formatted_origin not in ALLOWED_COUNTRIES:
+            raise BadRequestError(
+                message=f"We do not support importing tea from '{formatted_origin}'.",
+                error_code="UNSUPPORTED_TEA_ORIGIN",
+                details={
+                    "submitted_origin": formatted_origin,
+                    "allowed_regions": list(ALLOWED_COUNTRIES)
+                }
+            )
+            
+        for index, existing_tea in enumerate(_mock_database_teas):
+            if existing_tea['id'] == tea_id: 
+                updated_tea_dict['id'] = tea_id
+                _mock_database_teas[index] = updated_tea_dict
+                return update_data
+        
+        # If the loop completes without finding the item, raise a domain exception
+        raise ResourceNotFoundError(
+            message=f"Cannot update. Tea profile with ID {tea_id} does not exist.",
+            resource_name="Tea",
+            resource_id=tea_id,
+        )
+        

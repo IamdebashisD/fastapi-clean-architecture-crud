@@ -50,4 +50,16 @@ class TeaController:
             message="Tea fetched successfully.",
             data=tea
         )
-    
+        
+    @staticmethod
+    async def handle_tea_update(tea_id: str, update_payload: TeaCreate, response: Response) -> ApiResponseEnvelope:
+        updated_tea = await TeaService.update_tea_by_id(tea_id=tea_id, update_data=update_payload)
+        
+        response.status_code = status.HTTP_200_OK
+        return ApiResponseEnvelope(
+            success=True,
+            status_code=status.HTTP_200_OK,
+            message="Tea profile updated successfully.",
+            data=updated_tea
+        )
+        

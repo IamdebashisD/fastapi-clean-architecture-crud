@@ -18,3 +18,8 @@ async def get_all_teas(response: Response):
 async def get_tea_by_id(tea_id: str, response: Response):
     """HTTP endpoint to retrieve a single tea profile by ID."""
     return await TeaController.handle_get_tea_by_id(tea_id=tea_id, response=response)
+
+@router.put('/{tea_id}', response_model=ApiResponseEnvelope, status_code=status.HTTP_200_OK)
+async def update_tea(tea_id: str, update_payload: TeaCreate, response: Response):
+    """HTTP endpoint wrapper for updating a specific tea record."""
+    return await TeaController.handle_tea_update(tea_id=tea_id, update_payload=update_payload, response=response)
