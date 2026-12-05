@@ -23,3 +23,8 @@ async def get_tea_by_id(tea_id: str, response: Response):
 async def update_tea(tea_id: str, update_payload: TeaCreate, response: Response):
     """HTTP endpoint wrapper for updating a specific tea record."""
     return await TeaController.handle_tea_update(tea_id=tea_id, update_payload=update_payload, response=response)
+
+@router.delete('/{tea_id}', response_model=ApiResponseEnvelope)
+async def delete_tea(tea_id: str, response: Response):
+    """HTTP endpoint to delete a tea profile by ID."""
+    return await TeaController.handle_tea_delete(tea_id=tea_id, response=response)

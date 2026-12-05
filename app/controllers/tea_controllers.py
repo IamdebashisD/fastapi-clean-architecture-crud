@@ -62,4 +62,16 @@ class TeaController:
             message="Tea profile updated successfully.",
             data=updated_tea
         )
+    
+    @staticmethod
+    async def handle_tea_delete(tea_id: str, response: Response) -> ApiResponseEnvelope:
+        deleted_tea = await TeaService.delete_tea(tea_id=tea_id)
         
+        response.status_code = status.HTTP_200_OK
+        return ApiResponseEnvelope(
+            success=True,
+            status_code=status.HTTP_200_OK,
+            message="Tea profile deleted successfully.",
+            data=deleted_tea,
+        )
+         

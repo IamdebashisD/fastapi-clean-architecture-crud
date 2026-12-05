@@ -101,4 +101,23 @@ class TeaService:
             resource_name="Tea",
             resource_id=tea_id,
         )
+    
+    @staticmethod
+    async def delete_tea(tea_id: str) -> TeaBase:
+        """Removes a tea record from the data layer if it exists."""    
+        found_index = None
+        for index, tea_data in enumerate(_mock_database_teas):
+            if tea_data['id'] == tea_id:
+                found_index = index
+                break
+
+        if found_index is not None:
+            raw_data = _mock_database_teas.pop(found_index)
+            return TeaBase(**raw_data)
         
+        raise ResourceNotFoundError(
+            message=f"Cannot delete. Tea profile with ID '{tea_id}' does not exist.",
+            resource_name="Tea",
+            resource_id=tea_id,
+        )
+            
