@@ -1,0 +1,135 @@
+<svg class="dark " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 751.55 358" width="751.55" height="358" id="mca4da5__root" data-diagram-type="ascii">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-note .m-label{fill:var(--m-note-text)}.mercat .t-label{font-size:13px;font-weight:500}</style>
+  <style data-mercat-style="theme-light">#mca4da5__root{--m-text:#1f1f1f;--m-line:#545454;--m-note-text:#1f1f1f}</style>
+  <style data-mercat-style="theme-dark">#mca4da5__root.dark{--m-text:#e3e3e3;--m-line:#bfbfbf;--m-note-text:#e3e3e3}</style>
+  <style data-mercat-style="type">#mca4da5__root .bus-line{fill:none;stroke:var(--m-line);stroke-width:1.5px;stroke-linecap:round;stroke-linejoin:round}#mca4da5__root .annotation-text{fill:var(--m-text);font-size:13px;font-weight:500;white-space:pre}</style>
+  <style data-mercat-style="diagram">#mca4da5__root text{font-family:Google Sans Mono, Roboto Mono, monospace}</style>
+  <g class="mercat mercat-ascii">
+    <g class="m-edge" id="mca4da5__edge__pt__a0__0" data-role="connector">
+      <line x1="15" y1="25" x2="32" y2="25" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mca4da5__edge__pt__a1__0" data-role="connector">
+      <line x1="49" y1="47" x2="66" y2="47" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mca4da5__edge__pt__a2__0" data-role="connector">
+      <line x1="83" y1="69" x2="100" y2="69" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mca4da5__edge__pt__a4__0" data-role="connector">
+      <line x1="49" y1="91" x2="66" y2="91" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mca4da5__edge__pt__a5__0" data-role="connector">
+      <line x1="83" y1="113" x2="100" y2="113" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mca4da5__edge__pt__a7__0" data-role="connector">
+      <line x1="49" y1="135" x2="66" y2="135" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mca4da5__edge__pt__a8__0" data-role="connector">
+      <line x1="83" y1="157" x2="100" y2="157" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mca4da5__edge__pt__a10__0" data-role="connector">
+      <line x1="49" y1="179" x2="66" y2="179" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mca4da5__edge__pt__a11__0" data-role="connector">
+      <line x1="83" y1="201" x2="100" y2="201" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mca4da5__edge__pt__a13__0" data-role="connector">
+      <line x1="49" y1="223" x2="66" y2="223" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mca4da5__edge__pt__a14__0" data-role="connector">
+      <line x1="83" y1="245" x2="100" y2="245" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mca4da5__edge__pt__pt__0" data-role="connector">
+      <line x1="49" y1="267" x2="66" y2="267" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mca4da5__edge__a16__pt__0" data-role="connector">
+      <line x1="83" y1="267" x2="91.5" y2="267" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mca4da5__edge__a16__a17__0" data-role="connector">
+      <line x1="134" y1="267" x2="142.5" y2="267" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mca4da5__edge__pt__a18__0" data-role="connector">
+      <line x1="15" y1="289" x2="32" y2="289" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mca4da5__edge__pt__a20__0" data-role="connector">
+      <line x1="15" y1="311" x2="32" y2="311" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mca4da5__edge__pt__a22__0" data-role="connector">
+      <line x1="15" y1="333" x2="32" y2="333" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mca4da5__edge__pt__pt__1" data-role="connector">
+      <line x1="15" y1="25" x2="15" y2="333" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mca4da5__edge__pt__pt__2" data-role="connector">
+      <line x1="49" y1="47" x2="49" y2="267" class="m-path bus-line"/>
+    </g>
+    <g class="m-node m-note" id="mca4da5__note__a0" data-role="annotation">
+      <text x="44.75" y="25" class="m-label t-label annotation-text" text-anchor="start">app/</text>
+    </g>
+    <g class="m-node m-note" id="mca4da5__note__a1" data-role="annotation">
+      <text x="78.75" y="47" class="m-label t-label annotation-text" text-anchor="start">controllers/</text>
+    </g>
+    <g class="m-node m-note" id="mca4da5__note__a2" data-role="annotation">
+      <text x="112.75" y="69" class="m-label t-label annotation-text" text-anchor="start">tea_controllers.py</text>
+    </g>
+    <g class="m-node m-note" id="mca4da5__note__a3" data-role="annotation">
+      <text x="299.75" y="69" class="m-label t-label annotation-text" text-anchor="start"># Request orchestration &amp; response formatting</text>
+    </g>
+    <g class="m-node m-note" id="mca4da5__note__a4" data-role="annotation">
+      <text x="78.75" y="91" class="m-label t-label annotation-text" text-anchor="start">exceptions/</text>
+    </g>
+    <g class="m-node m-note" id="mca4da5__note__a5" data-role="annotation">
+      <text x="112.75" y="113" class="m-label t-label annotation-text" text-anchor="start">domain_exceptions.py</text>
+    </g>
+    <g class="m-node m-note" id="mca4da5__note__a6" data-role="annotation">
+      <text x="299.75" y="113" class="m-label t-label annotation-text" text-anchor="start"># Custom business logic exception classes</text>
+    </g>
+    <g class="m-node m-note" id="mca4da5__note__a7" data-role="annotation">
+      <text x="78.75" y="135" class="m-label t-label annotation-text" text-anchor="start">routes/</text>
+    </g>
+    <g class="m-node m-note" id="mca4da5__note__a8" data-role="annotation">
+      <text x="112.75" y="157" class="m-label t-label annotation-text" text-anchor="start">tea_routes.py</text>
+    </g>
+    <g class="m-node m-note" id="mca4da5__note__a9" data-role="annotation">
+      <text x="299.75" y="157" class="m-label t-label annotation-text" text-anchor="start"># FastAPI APIRouter endpoint definitions</text>
+    </g>
+    <g class="m-node m-note" id="mca4da5__note__a10" data-role="annotation">
+      <text x="78.75" y="179" class="m-label t-label annotation-text" text-anchor="start">schemas/</text>
+    </g>
+    <g class="m-node m-note" id="mca4da5__note__a11" data-role="annotation">
+      <text x="112.75" y="201" class="m-label t-label annotation-text" text-anchor="start">tea_schema.py</text>
+    </g>
+    <g class="m-node m-note" id="mca4da5__note__a12" data-role="annotation">
+      <text x="299.75" y="201" class="m-label t-label annotation-text" text-anchor="start"># Pydantic models &amp; input sanitization rules</text>
+    </g>
+    <g class="m-node m-note" id="mca4da5__note__a13" data-role="annotation">
+      <text x="78.75" y="223" class="m-label t-label annotation-text" text-anchor="start">services/</text>
+    </g>
+    <g class="m-node m-note" id="mca4da5__note__a14" data-role="annotation">
+      <text x="112.75" y="245" class="m-label t-label annotation-text" text-anchor="start">tea_services.py</text>
+    </g>
+    <g class="m-node m-note" id="mca4da5__note__a15" data-role="annotation">
+      <text x="299.75" y="245" class="m-label t-label annotation-text" text-anchor="start"># Core business rules &amp; in-memory data layer</text>
+    </g>
+    <g class="m-node m-note" id="mca4da5__note__a16" data-role="annotation">
+      <text x="95.75" y="267" class="m-label t-label annotation-text" text-anchor="start">init</text>
+    </g>
+    <g class="m-node m-note" id="mca4da5__note__a17" data-role="annotation">
+      <text x="146.75" y="267" class="m-label t-label annotation-text" text-anchor="start">.py</text>
+    </g>
+    <g class="m-node m-note" id="mca4da5__note__a18" data-role="annotation">
+      <text x="44.75" y="289" class="m-label t-label annotation-text" text-anchor="start">main.py</text>
+    </g>
+    <g class="m-node m-note" id="mca4da5__note__a19" data-role="annotation">
+      <text x="299.75" y="289" class="m-label t-label annotation-text" text-anchor="start"># FastAPI app initialization &amp; global exception handlers</text>
+    </g>
+    <g class="m-node m-note" id="mca4da5__note__a20" data-role="annotation">
+      <text x="44.75" y="311" class="m-label t-label annotation-text" text-anchor="start">requirements.txt</text>
+    </g>
+    <g class="m-node m-note" id="mca4da5__note__a21" data-role="annotation">
+      <text x="299.75" y="311" class="m-label t-label annotation-text" text-anchor="start"># Project dependencies</text>
+    </g>
+    <g class="m-node m-note" id="mca4da5__note__a22" data-role="annotation">
+      <text x="44.75" y="333" class="m-label t-label annotation-text" text-anchor="start">README.md</text>
+    </g>
+  </g>
+</svg>
