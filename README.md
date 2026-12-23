@@ -25,7 +25,7 @@ This project demonstrates separation of concerns, automated input sanitization, 
 
 ## Project Structure
 
-![Tea API Architecture Diagram](./assets/architecture.svg)
+![Tea API Architecture Diagram](./assets/diagram.svg)
 
 <br>
 
@@ -79,7 +79,7 @@ _(Or install directly with pip install "fastapi[standard]")_
 ## 4. Run the Development Server
 
 ```bash
-fastapi dev main.py
+uvicorn app.main:app --reload
 ```
 
 Once running, open your browser to:
